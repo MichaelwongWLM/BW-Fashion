@@ -1,0 +1,10 @@
+﻿Best-Integrity V3　Windows 上传说明
+
+此文件夹是 GitHub Pages 静态网站的发布文件。首页 index.html 就在当前层级。
+
+1. 审核通过后，打开已克隆的 D:\GitHub\BW-Fashion，在 GitHub Desktop 确认选中该仓库和 main 分支。先核对现有文件、CNAME、自定义域名及必要配置；如果有其他待提交改动，先与负责人核对。
+2. 在资源管理器中打开 D:\网站\V3-最终上传包，按 Ctrl+A、Ctrl+C，进入 D:\GitHub\BW-Fashion 根目录后按 Ctrl+V。复制的是文件夹内的全部内容。出现经过审核的同名旧静态文件提示时选择替换。复制完成后首页位于 D:\GitHub\BW-Fashion\index.html。
+3. 保留仓库中原有的 .git 及 .github（如有），保留 CNAME 与空文件 .nojekyll。不要清空仓库，不要把外层文件夹、源码或旁边的验收材料放进仓库。本次操作无需解压 ZIP。
+4. 在 GitHub Desktop 查看 Changes，确认域名文件、首页、产品、资源等变更符合预期。此次本地复制本身不会发布。由发布负责人选择发布时间，确认后自行 Commit 和 Push；Push 可能触发 GitHub Pages 更新。
+
+本目录已使用 Windows 普通文件名。234 条历史地址中，一部分使用独立静态跳转页，仅大小写不同而未写入的别名由自定义 404.html 在浏览器启用 JavaScript 时跳转。请保留该文件。

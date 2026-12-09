@@ -1,3 +1,4 @@
-:HL["/_next/static/css/73fdf3b6c4590b51.css","style"]
+:HL["/_next/static/css/173792764ab1665f.css","style"]
+:HL["/_next/static/css/721629eb767a0eda.css","style"]
 :HL["/images/logo.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"slug","param":{"type":"c","key":"products/womenswear","siblings":["_not-found","_global-error"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"uuNi63_kzT5QmtErmXlzU"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"slug","param":{"type":"c","key":"products/womenswear","siblings":["_not-found","_global-error"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"e17e8qeNMtE0YnEzcJfl_"}
