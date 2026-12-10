@@ -1,5 +1,5 @@
-:HL["/_next/static/css/856a23fb62bed73d.css","style"]
+:HL["/_next/static/css/c4b193205d7c5623.css","style"]
 :HL["/_next/static/css/721629eb767a0eda.css","style"]
 :HL["/images/logo.webp","image"]
-:HL["/images/facility/workshop-468.jpg","image",{"fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"Pj-6cUenCpdV7nVvrws0D"}
+:HL["/images/facility/workshop-468-800-9bdc2c4dac.webp","image",{"imageSrcSet":"/images/facility/workshop-468-480-dcaa44555e.webp 480w, /images/facility/workshop-468-800-9bdc2c4dac.webp 800w, /images/facility/workshop-468-1280-2305eacde3.webp 1280w","imageSizes":"(max-width: 600px) 92vw, (max-width: 1350px) 48vw, 640px","fetchPriority":"high"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"9IqsZ4PrIVYfPdHlNj0Iw"}

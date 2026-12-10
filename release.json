@@ -1,5 +1,13 @@
 {
-  "version": "website-v3",
-  "products": 53,
-  "builtAt": "2026-12-09T16:13:58.159Z"
+  "version": "website-v3.1",
+  "products": 141,
+  "categories": {
+    "Men's Wear": 21,
+    "Women's Wear": 37,
+    "Children's Wear": 21,
+    "Pants & Denim": 27,
+    "Pet Apparel": 9,
+    "Stage & Performance Costumes": 26
+  },
+  "builtAt": "2026-12-10T16:09:20.126Z"
 }

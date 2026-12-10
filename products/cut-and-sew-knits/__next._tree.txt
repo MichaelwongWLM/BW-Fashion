@@ -1,4 +1,0 @@
-:HL["/_next/static/css/856a23fb62bed73d.css","style"]
-:HL["/_next/static/css/721629eb767a0eda.css","style"]
-:HL["/images/logo.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"slug","param":{"type":"c","key":"products/cut-and-sew-knits","siblings":["_not-found","_global-error"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"Pj-6cUenCpdV7nVvrws0D"}
